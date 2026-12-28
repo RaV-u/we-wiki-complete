@@ -1,0 +1,21 @@
+{
+  "version": "complete-v2",
+  "checks": {
+    "sourceArchiveEntriesCompared": 19466,
+    "sourceByteCopiesVerified": 19466,
+    "uniqueByteBlobsVerified": 8674,
+    "pageOriginalTextVerified": 6598,
+    "localLinkReferencesChecked": 71292,
+    "formattedPagesChecked": 6598,
+    "localImageReferencesChecked": 536,
+    "menuNodesChecked": 6562,
+    "documentPreviewFilesChecked": 271,
+    "packagedSourceHashesVerified": 19466,
+    "packagedUniqueSourceBlobsVerified": 8674
+  },
+  "errors": 0,
+  "examples": [],
+  "scope": "Byte-for-byte verification of all files recursively inside supplied ZIP and RAR archives plus all three standalone HTML exports; independent extraction comparison for readable article text on every indexed page; static link, image and active-script integrity. Original database bytes retained, not parsed or run. Full Chromium visual test not completed (browser executable unavailable).",
+  "logicChecks": "PASS: home, FTTH menus, folder navigation, original IP article, bookmarks, full-text FTTH search, local SR workflow, source library and original source links, nested CPE images, PDF preview, SCORM slide text preview, audit.",
+  "packageLayout": "Part1 and Part2 extract into the same WE-Wiki-Complete folder; no duplicate entries."
+}
